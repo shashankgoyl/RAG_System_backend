@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+langchain
+langchain-groq
+langchain-community
+scikit-learn
+numpy
+python-dotenv
+httpx
+aiofiles
+tqdm

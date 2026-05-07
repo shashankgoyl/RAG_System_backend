@@ -1,0 +1,17 @@
+{
+  "habits": [],
+  "personal_facts": [],
+  "personality_traits": [],
+  "communication_style": {
+    "message_length": "medium",
+    "tone": "casual",
+    "emoji_usage": "rare",
+    "notable_patterns": [],
+    "avg_message_length_chars": 57.3,
+    "emoji_usage_heuristic": "rare",
+    "exclamation_rate": 0.5,
+    "question_rate": 0.23
+  },
+  "interests": [],
+  "relationships": []
+}
